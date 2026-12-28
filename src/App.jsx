@@ -400,6 +400,8 @@ export default function App() {
 
       <main>
         <section className="hero" id="home">
+          <video className="herobg" src="/church/hero.mp4" poster="/church/hero.jpg" autoPlay muted loop playsInline preload="auto" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none'; }}></video>
+          <div className="hshade" aria-hidden="true"></div>
           <div className="rays" aria-hidden="true"></div>
           <div className="wrap heroin">
             <div className="herotext">
