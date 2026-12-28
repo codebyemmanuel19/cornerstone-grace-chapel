@@ -35,8 +35,8 @@ function Logo({ light }) {
   return (
     <a className={'logo' + (light ? ' light' : '')} href="#home" aria-label={CHURCH.name}>
       <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
-        <rect x="13" y="3" width="6" height="26" rx="2" fill="#C9A24B"/>
-        <rect x="6" y="10" width="20" height="6" rx="2" fill="#C9A24B"/>
+        <rect x="13" y="3" width="6" height="26" rx="2" fill="#C4532F"/>
+        <rect x="6" y="10" width="20" height="6" rx="2" fill="#C4532F"/>
       </svg>
       <span>Cornerstone<b>Grace Chapel</b></span>
     </a>
