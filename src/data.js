@@ -13,14 +13,14 @@ export const SERVICES = [
 ];
 
 export const SERMONS = [
-  { id: 1, title: 'Anchored in Every Storm', speaker: 'Pastor Daniel Eze', date: '2026-12-21', series: 'Anchored', scripture: 'Hebrews 6:19', length: '42 min' },
-  { id: 2, title: 'The Hope That Holds', speaker: 'Pastor Daniel Eze', date: '2026-12-14', series: 'Anchored', scripture: 'Romans 15:13', length: '38 min' },
-  { id: 3, title: 'Peace That Makes No Sense', speaker: 'Pastor Grace Ibe', date: '2026-12-07', series: 'Anchored', scripture: 'Philippians 4:7', length: '35 min' },
-  { id: 4, title: 'Do Not Fear', speaker: 'Pastor Daniel Eze', date: '2026-11-30', series: 'Faith Over Fear', scripture: 'Isaiah 41:10', length: '40 min' },
-  { id: 5, title: 'Walking on Water', speaker: 'Pastor Samuel Ade', date: '2026-11-23', series: 'Faith Over Fear', scripture: 'Matthew 14:29', length: '44 min' },
-  { id: 6, title: 'When God Says Wait', speaker: 'Pastor Grace Ibe', date: '2026-11-16', series: 'Faith Over Fear', scripture: 'Psalm 27:14', length: '37 min' },
-  { id: 7, title: 'Teach Us to Pray', speaker: 'Pastor Daniel Eze', date: '2026-11-09', series: 'The Praying Church', scripture: 'Luke 11:1', length: '46 min' },
-  { id: 8, title: 'Prayer That Moves Mountains', speaker: 'Pastor Samuel Ade', date: '2026-11-02', series: 'The Praying Church', scripture: 'Mark 11:23', length: '41 min' },
+  { id: 1, img: '/church/sermons/sermon-1.jpg', title: 'Anchored in Every Storm', speaker: 'Pastor Daniel Eze', date: '2026-12-21', series: 'Anchored', scripture: 'Hebrews 6:19', length: '42 min' },
+  { id: 2, img: '/church/sermons/sermon-2.jpg', title: 'The Hope That Holds', speaker: 'Pastor Daniel Eze', date: '2026-12-14', series: 'Anchored', scripture: 'Romans 15:13', length: '38 min' },
+  { id: 3, img: '/church/sermons/sermon-3.jpg', title: 'Peace That Makes No Sense', speaker: 'Pastor Grace Ibe', date: '2026-12-07', series: 'Anchored', scripture: 'Philippians 4:7', length: '35 min' },
+  { id: 4, img: '/church/sermons/sermon-4.jpg', title: 'Do Not Fear', speaker: 'Pastor Daniel Eze', date: '2026-11-30', series: 'Faith Over Fear', scripture: 'Isaiah 41:10', length: '40 min' },
+  { id: 5, img: '/church/sermons/sermon-5.jpg', title: 'Walking on Water', speaker: 'Pastor Samuel Ade', date: '2026-11-23', series: 'Faith Over Fear', scripture: 'Matthew 14:29', length: '44 min' },
+  { id: 6, img: '/church/sermons/sermon-6.jpg', title: 'When God Says Wait', speaker: 'Pastor Grace Ibe', date: '2026-11-16', series: 'Faith Over Fear', scripture: 'Psalm 27:14', length: '37 min' },
+  { id: 7, img: '/church/sermons/sermon-7.jpg', title: 'Teach Us to Pray', speaker: 'Pastor Daniel Eze', date: '2026-11-09', series: 'The Praying Church', scripture: 'Luke 11:1', length: '46 min' },
+  { id: 8, img: '/church/sermons/sermon-8.jpg', title: 'Prayer That Moves Mountains', speaker: 'Pastor Samuel Ade', date: '2026-11-02', series: 'The Praying Church', scripture: 'Mark 11:23', length: '41 min' },
 ];
 
 export const MINISTRIES = [

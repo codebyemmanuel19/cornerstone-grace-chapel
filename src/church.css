@@ -263,3 +263,20 @@ details p{margin-top:10px;color:var(--mute)}
 .hshade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,22,51,.92) 0%,rgba(11,22,51,.66) 55%,rgba(11,22,51,.42) 100%),linear-gradient(180deg,rgba(11,22,51,.55) 0%,transparent 30%,rgba(11,22,51,.7) 100%)}
 @media(max-width:960px){.hshade{background:linear-gradient(180deg,rgba(11,22,51,.82),rgba(11,22,51,.7))}}
 @media(prefers-reduced-motion:reduce){.herobg{display:none}}
+/* sermon photos */
+.sthumb.hasimg{background-size:cover;background-position:center top}
+.sthumb.hasimg::before{background:linear-gradient(180deg,rgba(11,22,51,0) 40%,rgba(11,22,51,.7))}
+.sthumb.hasimg .sref{display:none}
+.mph{background-size:cover;background-position:center top;position:relative}
+.mph::before{content:'';position:absolute;inset:0;background:rgba(11,22,51,.55)}
+.mph>*{position:relative}
+.feat{position:relative;display:block;width:100%;aspect-ratio:21/9;border-radius:26px;overflow:hidden;margin:0 0 34px;background:#0B1633;box-shadow:0 30px 60px rgba(11,22,51,.22);text-align:left}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 30%;transition:transform .6s ease}
+.feat:hover img{transform:scale(1.04)}
+.fshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,51,0) 35%,rgba(11,22,51,.88))}
+.fplay{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:84px;height:84px;border-radius:50%;background:var(--gold);color:#1a1405;display:grid;place-items:center;padding-left:5px;box-shadow:0 0 0 12px rgba(255,255,255,.16)}
+.ftxt{position:absolute;left:34px;right:34px;bottom:28px;color:#fff;display:grid;gap:8px}
+.flabel{justify-self:start;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:#1a1405;padding:5px 12px;border-radius:999px}
+.ftxt strong{font-family:var(--serif);font-size:clamp(24px,3.6vw,42px);line-height:1.1;font-weight:600}
+.ftxt small{font-size:14px;opacity:.88}
+@media(max-width:700px){.feat{aspect-ratio:4/5}.feat img{object-position:38% 50%}.fplay{top:38%;right:50%;transform:translate(50%,-50%);width:72px;height:72px}.ftxt{left:20px;right:20px;bottom:20px}}

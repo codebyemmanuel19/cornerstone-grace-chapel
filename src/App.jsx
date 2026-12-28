@@ -115,7 +115,7 @@ function SermonModal({ s, onClose }) {
         <button className="mclose" onClick={onClose} aria-label="Close"><Ico n="close" /></button>
         <div className="mvideo">
           {s.video ? <iframe src={s.video} title={s.title} allowFullScreen /> : (
-            <div className="mph"><span className="bigplay"><Ico n="play" size={34} /></span><small>Your sermon video plays here</small></div>
+            <div className="mph" style={s.img ? { backgroundImage: 'url(' + s.img + ')' } : undefined}><span className="bigplay"><Ico n="play" size={34} /></span><small>Your sermon video plays here</small></div>
           )}
         </div>
         <div className="mbody">
@@ -144,6 +144,16 @@ function Sermons() {
     <section className="sec cream" id="sermons">
       <div className="wrap">
         <SectionHead eyebrow="Sermons" title="Hear the Word again" text="Missed a Sunday? Watch or revisit any message, any time." />
+        <button className="feat" onClick={() => setOpen(SERMONS[0])} aria-label="Play the latest message">
+          <img src="/church/sermons/latest.jpg" alt="" loading="lazy" />
+          <span className="fshade"></span>
+          <span className="fplay"><Ico n="play" size={34} /></span>
+          <span className="ftxt">
+            <span className="flabel">Latest message</span>
+            <strong>{SERMONS[0].title}</strong>
+            <small>{SERMONS[0].speaker} &middot; {SERMONS[0].scripture} &middot; {SERMONS[0].length}</small>
+          </span>
+        </button>
         <div className="toolbar">
           <div className="chips">
             {seriesList.map((x) => (
@@ -156,7 +166,7 @@ function Sermons() {
         <div className="sgrid">
           {shown.map((s, i) => (
             <button className="scard" key={s.id} onClick={() => setOpen(s)}>
-              <div className={'sthumb g' + (SERMONS.indexOf(s) % 3)}>
+              <div className={'sthumb g' + (SERMONS.indexOf(s) % 3) + (s.img ? ' hasimg' : '')} style={s.img ? { backgroundImage: 'url(' + s.img + ')' } : undefined}>
                 <span className="sref">{s.scripture}</span>
                 <span className="splay"><Ico n="play" size={22} /></span>
                 <span className="slen">{s.length}</span>
